@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 720" role="img" aria-label="One block, the same block turned half way round, and the N that is left between them">
+<style>
+.o,.t,.n{animation:8s cubic-bezier(.65,0,.35,1) infinite both}
+.o{animation-name:o}.t{animation-name:t;transform-origin:50px 50px}.n{animation-name:n}
+@keyframes o{0%{opacity:0}6%,94%{opacity:1}to{opacity:0}}
+@keyframes t{0%,14%{opacity:0;transform:rotate(-180deg)}18%{opacity:1;transform:rotate(-180deg)}42%,94%{opacity:1;transform:none}to{opacity:0;transform:none}}
+@keyframes n{0%,46%{opacity:0}56%,86%{opacity:1}94%,to{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<path fill="#e6ddd0" d="M0 0H1600V720H0z"/>
+<g transform="translate(560 120) scale(4.8)"><path class="n" fill="#2a0c10" d="M10 0H31L70 65V14H90V100H69L30 35V86H10Z"/><path class="o" fill="#752329" d="M0 0H10V86H30V35L69 100H0Z"/><path class="t" fill="#752329" d="M100 100H90V14H70V65L31 0H100Z"/></g>
+</svg>
