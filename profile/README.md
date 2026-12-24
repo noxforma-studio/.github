@@ -32,7 +32,7 @@ A house of our own design. No camera ever stood there: every frame was modelled,
 
 <br>
 
-### One block, made twice
+### Two blocks, one N
 
 <img src="mark.svg" alt="One block, the same block turned half way round, and the N that is left between them" width="100%">
 
