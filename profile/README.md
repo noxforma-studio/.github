@@ -12,7 +12,7 @@
 
 ### Walk in before it is built
 
-<img src="house.webp" alt="A flight over a mountain lake at dusk to a concrete house on a rock, past the pool and into the living room and kitchen" width="100%">
+<img src="house.webp" alt="A flight over a mountain lake at dusk to a concrete house on a rock, past the pool, through the rooms and back out over the lake" width="100%">
 
 A house of our own design. No camera ever stood there: every frame was modelled, lit and rendered.
 
